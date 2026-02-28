@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  tetris-vue:
+    build: .
+    container_name: tetris-vue
+    restart: always
+    ports:
+      - "8002:80"
